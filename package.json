@@ -7,7 +7,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite serve",
-    "build": "vite build && npm run imageCompression",
+    "build": "vite build",
     "preview": "npm run build && vite preview",
     "format": "prettier --write ./src/**",
     "imageCompression": "imagemin dist/assets/images/* --out-dir=dist/assets/images",
@@ -29,10 +29,10 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/stambolievv/Christening-Invitation.git"
+    "url": "git+https://github.com/mikodaray/frankiebaptism2.git"
   },
   "bugs": {
-    "url": "https://github.com/stambolievv/Christening-Invitation/issues"
+    "url": "https://github.com/mikodaray/frankiebaptism2/issues"
   },
   "dependencies": {
     "lit": "^2.6.1",
