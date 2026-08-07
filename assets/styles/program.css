@@ -52,5 +52,5 @@
   top: 0;
   left: 50%;
   transform: translateX(-50%);
-  background: var(--clr-primary-800);
+  background: var(--clr-primary-900);
 }

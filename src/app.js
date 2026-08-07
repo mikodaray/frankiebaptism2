@@ -4,6 +4,7 @@ import { invitationCreate, invitationView } from './views';
 
 page(decorateContext);
 page('/', invitationCreate, initParticles);
+page('/pokana', invitationView, initParticles);
 page('/pokana/:id', invitationView, initParticles);
 
 page.start();

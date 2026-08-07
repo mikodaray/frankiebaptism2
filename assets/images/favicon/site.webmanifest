@@ -1,6 +1,6 @@
 {
-    "name": "Покана",
-    "short_name": "Покана",
+    "name": "Invitation",
+    "short_name": "Invitation",
     "icons": [
         {
             "src": "android-chrome-96x96.png",
@@ -22,7 +22,7 @@
         }
     ],
     "start_url": "/",
-    "theme_color": "#cce2f7",
-    "background_color": "#cce2f7",
+    "theme_color": "#fbcfe8",
+    "background_color": "#fbcfe8",
     "display": "standalone"
 }

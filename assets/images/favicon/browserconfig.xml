@@ -4,7 +4,7 @@
         <tile>
             <square70x70logo src="mstile-70x70.png"/>
             <square150x150logo src="mstile-150x150.png"/>
-            <TileColor>#cce2f7</TileColor>
+            <TileColor>#fbcfe8</TileColor>
         </tile>
     </msapplication>
 </browserconfig>
